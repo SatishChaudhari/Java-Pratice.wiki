@@ -1,4 +1,5 @@
-**# Principles of object-oriented programming**
+# **Principles of object-oriented programming**
+
 These are the four main principles of the object-oriented programming paradigm. 
 Understanding them is essential to becoming a successful programmer.
 
@@ -7,21 +8,24 @@ Understanding them is essential to becoming a successful programmer.
 > * Abstraction
 > * Polymorphism
 
-**## Encapsulation**
+## Encapsulation
+
 Encapsulation is a process of wrapping code and data together into a single unit.
 
 It's like a capsule containing a mix of several medicines, and it is a technique that helps protect instance variables.
 
 This can be achieved by using private access modifiers that can’t be accessed by anything outside the class. To access private states safely, we have to provide public getter and setter methods. (In Java, these methods should follow JavaBeans naming standards.)
 
-## Advantages of encapsulation in Java
+  ### Advantages of encapsulation in Java
+
 We can make a class read-only or write-only: 
 For a read-only class, we should provide only a getter method. 
 For a write-only class, we should provide only a setter method.
 Control over the data: We can control the data by providing logic to setter methods, just like we restricted the stock keeper from assigning negative values in the example.
 Data hiding: other classes can’t access private members of a class directly.
 
-**## Inheritance**
+## Inheritance
+
 Inheritance is a mechanism in which one object acquires all the states and behaviours of a parent object.
 
 Inheritance uses a parent-child relationship (IS-A relationship).
